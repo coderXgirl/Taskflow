@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TaskFlow | Manage Your Day</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- SIDEBAR -->
+
+    <aside class="sidebar">
+
+        <h2 class="logo">Task<span>Flow.</span></h2>
+
+        <p class="menu-title">MENU</p>
+
+        <nav>
+            <a href="#dashboard" class="active">🏠 Dashboard</a>
+            <a href="#tasks">📋 My Tasks</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <p>Stay focused.</p>
+            <h3>One task at a time.</h3>
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+
+    <main class="main-content" id="dashboard">
+
+        <!-- TOP BAR -->
+
+        <header class="topbar">
+
+            <div>
+                <p class="welcome">WELCOME BACK 👋</p>
+                <h1>My Dashboard</h1>
+            </div>
+
+            <div class="profile">
+                <span>👩‍💻</span>
+                <p>My Workspace</p>
+            </div>
+
+        </header>
+
+
+        <!-- TASK SUMMARY -->
+
+        <section class="summary">
+
+            <div class="summary-card">
+                <p>Total Tasks</p>
+                <h2 id="totalTasks">0</h2>
+            </div>
+
+            <div class="summary-card">
+                <p>Completed</p>
+                <h2 id="completedTasks">0</h2>
+            </div>
+
+            <div class="summary-card">
+                <p>Pending</p>
+                <h2 id="pendingTasks">0</h2>
+            </div>
+
+        </section>
+
+
+        <!-- TASK SECTION -->
+
+        <section class="task-section" id="tasks">
+
+            <div class="section-heading">
+                <div>
+                    <p class="welcome">YOUR PRODUCTIVITY</p>
+                    <h2>My Tasks</h2>
+                </div>
+            </div>
+
+
+            <!-- ADD TASK FORM -->
+
+            <form id="taskForm">
+
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="What needs to be done?"
+                    autocomplete="off"
+                >
+
+                <button type="submit">+ Add Task</button>
+
+            </form>
+
+
+            <!-- FILTER BUTTONS -->
+
+            <div class="filters">
+
+                <button class="filter-btn active" data-filter="all">All</button>
+
+                <button class="filter-btn" data-filter="pending">Pending</button>
+
+                <button class="filter-btn" data-filter="completed">Completed</button>
+
+            </div>
+
+
+            <!-- TASK LIST -->
+
+            <div id="taskList">
+
+                <div class="empty-state">
+                    <span>📝</span>
+                    <h3>No tasks yet!</h3>
+                    <p>Add your first task to get started.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <footer>
+            <p>Made with focus & creativity | TaskFlow © 2026</p>
+        </footer>
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
